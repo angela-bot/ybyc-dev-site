@@ -1,2 +1,2 @@
-User-agent: *
-Disallow: /ybycmembers/
+User-agent: dotbot 
+Disallow: /
